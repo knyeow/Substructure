@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00b27e53dd4195b40a3db9ff8f167e8d, type: 3}
+  m_Name: DefaultItemCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Substructure.Game.Inventory.ItemCatalogConfig
+  configId: item-catalog
+  schemaVersion: 1
+  items:
+  - itemId: demo_skin
+    localizationKey: item.demo_skin
+    priceCurrencyId: coins
+    price: 150
+    defaultUnlocked: 0

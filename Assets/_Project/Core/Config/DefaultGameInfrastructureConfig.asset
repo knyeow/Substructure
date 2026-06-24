@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66ae2169c37444743b2518827bdbc9ee, type: 3}
+  m_Name: DefaultGameInfrastructureConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Substructure.Core.Config.GameInfrastructureConfig
+  configId: game-infrastructure
+  schemaVersion: 1
+  saveConfig: {fileID: 11400000, guid: 546ac1c91aff26a4884d1b486c4a0e5c, type: 2}
+  remoteConfig: {fileID: 11400000, guid: 06b34d5f844b2fb42967ec610b7848ce, type: 2}
+  localizationConfig: {fileID: 11400000, guid: 4b03ac3e1fa12784589aa49cf8d893b1, type: 2}
+  audioConfig: {fileID: 11400000, guid: 87f2815ffc9e3d54480955d2ca2e7cbd, type: 2}
+  analyticsConfig: {fileID: 11400000, guid: 795111f8974773a4a86bd3a8bd8aa666, type: 2}
+  monetizationConfig: {fileID: 11400000, guid: 4f88eb61878807f478681966ce9200a8, type: 2}
+  platformConfig: {fileID: 11400000, guid: b521fd9e815f06e42b2343bc784fad57, type: 2}
+  economyConfig: {fileID: 11400000, guid: 1c1049148888a3a4b9cad1d1a734fd25, type: 2}
+  itemCatalogConfig: {fileID: 11400000, guid: bc28ea369b42a9d41aa7cdd1c5545b39, type: 2}
+  simulatedBootDelaySeconds: 0.75
+  initializeSampleOnBoot: 1

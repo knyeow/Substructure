@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81f93f662f0084b42a17b4851f7fe467, type: 3}
+  m_Name: DefaultAnalyticsConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Substructure.Analytics.AnalyticsConfig
+  configId: analytics-config
+  schemaVersion: 1
+  logToConsole: 1
+  defaultEvents:
+  - eventName: session_start
+    description: App session started.
+  - eventName: game_loop_start
+    description: Sample game loop started.
+  - eventName: game_loop_end
+    description: Sample game loop ended.
+  - eventName: economy_transaction
+    description: Currency or item transaction.
+  - eventName: ad_rewarded_completed
+    description: Rewarded ad mock completed.
+  - eventName: ad_interstitial_shown
+    description: Interstitial ad mock shown.
+  - eventName: remote_config_refresh
+    description: Remote config mock refreshed.
+  - eventName: error_logged
+    description: Diagnostic error logged.

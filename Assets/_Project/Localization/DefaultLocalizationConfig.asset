@@ -1,0 +1,161 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b6798e61ab631946b5a9a7da28e3e56, type: 3}
+  m_Name: DefaultLocalizationConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Substructure.Localization.LocalizationConfig
+  configId: localization-config
+  schemaVersion: 1
+  defaultLanguage: en
+  supportedLanguages:
+  - en
+  - tr
+  entries:
+  - key: app.title
+    english: Core Infrastructure Sample
+    turkish: Core Altyapi Ornegi
+    extraValues: []
+  - key: loading.message
+    english: Preparing systems...
+    turkish: Sistemler hazirlaniyor...
+    extraValues: []
+  - key: menu.start
+    english: Start Sample Loop
+    turkish: Ornek Loop Baslat
+    extraValues: []
+  - key: menu.settings
+    english: Settings
+    turkish: Ayarlar
+    extraValues: []
+  - key: menu.subtitle
+    english: Reusable game foundation
+    turkish: Yeniden kullanilabilir oyun temeli
+    extraValues: []
+  - key: gameplay.title
+    english: Sample Gameplay Loop
+    turkish: Ornek Oynanis Dongusu
+    extraValues: []
+  - key: gameplay.earn
+    english: Earn Coins
+    turkish: Coin Kazan
+    extraValues: []
+  - key: gameplay.spend
+    english: Spend Coins
+    turkish: Coin Harca
+    extraValues: []
+  - key: gameplay.reward
+    english: Claim Reward
+    turkish: Odul Al
+    extraValues: []
+  - key: gameplay.shop
+    english: Unlock Demo Skin
+    turkish: Demo Skin Ac
+    extraValues: []
+  - key: gameplay.rewarded
+    english: Watch Rewarded Ad
+    turkish: Odullu Reklam Izle
+    extraValues: []
+  - key: gameplay.interstitial
+    english: Show Interstitial
+    turkish: Gecis Reklami Goster
+    extraValues: []
+  - key: gameplay.remote
+    english: Refresh Remote Config
+    turkish: Remote Config Yenile
+    extraValues: []
+  - key: gameplay.scenario
+    english: Run Scenario Test
+    turkish: Senaryo Testi Calistir
+    extraValues: []
+  - key: gameplay.back
+    english: Back to Menu
+    turkish: Menuye Don
+    extraValues: []
+  - key: currency.coins
+    english: 'Coins: {0}'
+    turkish: 'Coin: {0}'
+    extraValues: []
+  - key: item.demo_skin
+    english: Demo Skin
+    turkish: Demo Skin
+    extraValues: []
+  - key: settings.title
+    english: Settings
+    turkish: Ayarlar
+    extraValues: []
+  - key: settings.music
+    english: Music
+    turkish: Muzik
+    extraValues: []
+  - key: settings.sfx
+    english: SFX
+    turkish: Efekt
+    extraValues: []
+  - key: settings.mute
+    english: Mute
+    turkish: Sessiz
+    extraValues: []
+  - key: settings.language
+    english: Language
+    turkish: Dil
+    extraValues: []
+  - key: settings.close
+    english: Close
+    turkish: Kapat
+    extraValues: []
+  - key: debug.title
+    english: Debug Panel
+    turkish: Debug Panel
+    extraValues: []
+  - key: debug.add.currency
+    english: +500 Coins
+    turkish: +500 Coin
+    extraValues: []
+  - key: debug.remove.currency
+    english: -100 Coins
+    turkish: -100 Coin
+    extraValues: []
+  - key: debug.reset.save
+    english: Reset Save
+    turkish: Save Sifirla
+    extraValues: []
+  - key: debug.remote.refresh
+    english: Refresh Config
+    turkish: Config Yenile
+    extraValues: []
+  - key: debug.toggle
+    english: Debug
+    turkish: Debug
+    extraValues: []
+  - key: toast.saved
+    english: Saved
+    turkish: Kaydedildi
+    extraValues: []
+  - key: toast.reward.claimed
+    english: Reward claimed
+    turkish: Odul alindi
+    extraValues: []
+  - key: toast.not.enough.currency
+    english: Not enough coins
+    turkish: Yeterli coin yok
+    extraValues: []
+  - key: toast.item.unlocked
+    english: Item unlocked
+    turkish: Item acildi
+    extraValues: []
+  - key: toast.remote.refreshed
+    english: Remote config refreshed
+    turkish: Remote config yenilendi
+    extraValues: []
+  - key: toast.scenario.done
+    english: Scenario test completed
+    turkish: Senaryo testi tamamlandi
+    extraValues: []

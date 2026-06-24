@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b89f6051d4730a4cad02851549688ff, type: 3}
+  m_Name: DefaultMonetizationConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Substructure.Monetization.MonetizationConfig
+  configId: monetization-config
+  schemaVersion: 1
+  testMode: 1
+  noAdsPurchased: 0
+  placements:
+  - placementId: rewarded_demo
+    placementType: 0
+    readyByDefault: 1
+    rewardCoins: 50
+  - placementId: interstitial_demo
+    placementType: 1
+    readyByDefault: 1
+    rewardCoins: 0
+  - placementId: banner_demo
+    placementType: 2
+    readyByDefault: 0
+    rewardCoins: 0

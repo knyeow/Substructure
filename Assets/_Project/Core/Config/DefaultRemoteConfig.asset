@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ead7c5ccd4b403047aa202677941a54d, type: 3}
+  m_Name: DefaultRemoteConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Substructure.Core.Config.RemoteConfigConfig
+  configId: remote-config
+  schemaVersion: 1
+  defaults:
+  - key: economy.coin_multiplier
+    valueType: 2
+    stringValue: 
+    intValue: 0
+    floatValue: 1
+    boolValue: 0
+    experimentId: sample_ab
+    variantId: control
+  - key: ads.interstitial_enabled
+    valueType: 3
+    stringValue: 
+    intValue: 0
+    floatValue: 0
+    boolValue: 1
+    experimentId: sample_ab
+    variantId: control
+  - key: sample.welcome_variant
+    valueType: 0
+    stringValue: A
+    intValue: 0
+    floatValue: 0
+    boolValue: 0
+    experimentId: sample_ab
+    variantId: A
